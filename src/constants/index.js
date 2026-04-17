@@ -17,12 +17,6 @@ import {
   java,
   mysql,
   git,
-  monster,
-  crmnext,
-  nickelfox,
-  newgen,
-  skillrisers,
-  proximus,
   aptihealthWeb,
   aptihealthApp,
   zealWeb,
@@ -30,7 +24,6 @@ import {
   rollWeb,
   rollApp,
   linkedIn,
-  github,
 } from "../assets";
 
 const navigationPaths = {
@@ -61,7 +54,7 @@ const services = [
     icon: web,
   },
   {
-    title: "NextJs Developer",
+    title: "NestJS Developer",
     icon: creator,
   },
   {
@@ -69,8 +62,20 @@ const services = [
     icon: mobile,
   },
   {
-    title: "NodeJs Developer",
+    title: "Node.js Developer",
     icon: backend,
+  },
+  {
+    title: "MEAN Stack Engineer",
+    icon: web,
+  },
+  {
+    title: "MERN Stack Engineer",
+    icon: mobile,
+  },
+  {
+    title: "AI Engineer",
+    icon: creator,
   },
 ];
 
@@ -97,6 +102,10 @@ const technologies = [
   },
   {
     name: "Next JS",
+    icon: nextJs,
+  },
+  {
+    name: "Nest JS",
     icon: nextJs,
   },
   {
@@ -135,96 +144,188 @@ const technologies = [
 
 const experiences = [
   {
-    title: "Software Engineer II",
-    company_name: "Monster + CareerBuilder",
-    company_website: "https://www.linkedin.com/company/monster/about/",
-    icon: monster,
+    title: "Lead Software Engineer",
+    company_name: "Lawyerd",
+    company_website: "https://www.linkedin.com/",
+    icon: creator,
     iconBg: "#E6DEDD",
-    date: "Feb 2025 - Present",
+    date: "Mar 2026 - Present",
     points: [
-      "Enhanced the employer job portal with job posting, applicant tracking, multi-user access, and subscription model.",
-      "Integrated AI-Agents for job posting, applicant insights, job-candidate matching reducing recruiter effort by 80%.",
-      "Worked on AI Interview Agent to schedule automated interviews, targeting a 50% reduction in recruiter efforts.",
-      "Worked across AWS (Lambda, SQS, SNS, S3, KDS, DynamoDB, Elasticsearch) and monitoring tools like Splunk.",
+      "Leading end-to-end design and delivery of scalable software modules.",
+      "Driving architecture decisions, code quality standards, and team mentoring.",
+      "Collaborating with product and engineering stakeholders for roadmap execution.",
+      "Improving reliability, performance, and development velocity across projects.",
+    ],
+  },
+  {
+    title: "Full Stack Developer",
+    company_name: "WAISL Limited",
+    company_website: "https://www.linkedin.com/company/waisl/",
+    icon: web,
+    iconBg: "#E6DEDD",
+    date: "Feb 2024 - Feb 2026",
+    points: [
+      "Designed and implemented microservices-based backend for airport operations.",
+      "Developed REST APIs for AODB, GRMS, and FRMS integrations.",
+      "Implemented secure RBAC and JWT authentication across modules.",
+      "Managed deployments using PM2 and NGINX with high availability.",
     ],
   },
   {
     title: "Software Engineer",
-    company_name: "Crmnext",
-    company_website: "https://www.businessnext.com/crm",
-    icon: crmnext,
+    company_name: "dox2U",
+    company_website: "https://www.linkedin.com/company/dox-2u/",
+    icon: mobile,
     iconBg: "#E6DEDD",
-    date: "Nov 2023 - Dec 2024",
+    date: "Apr 2023 - Jan 2024",
     points: [
-      "Developed Flow and Layout Designers for HDFC, PNB, IOB, and Utkarsh Bank.",
-      "Boosted team efficiency by 50% by implementing monorepo architecture and reusable Design-System.",
-      "Integrated GenAI models to automate flow creation from user prompts, eliminating manual configuration efforts.",
-      "Integrated unit testing with 80% code coverage, enhancing code reliability and reducing bugs.",
-    ],
-  },
-  {
-    title: "Software Engineer",
-    company_name: "Nickelfox Technologies",
-    company_website: "https://www.nickelfox.com/",
-    icon: nickelfox,
-    iconBg: "#E6DEDD",
-    date: "Jan 2022 - Nov 2023",
-    points: [
-      "Developing and maintaining web and mobile applications using React.js, React-native and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Built responsive UI using Angular and Material UI.",
+      "Developed backend APIs with Node.js and JWT authentication.",
+      "Implemented RBAC, folder-level permissions, and session management.",
+      "Improved backend performance with asynchronous processing.",
     ],
   },
   {
     title: "Software Developer",
-    company_name: "Newgen Software",
-    company_website: "https://newgensoft.com/home-india/",
-    icon: newgen,
+    company_name: "Techpanda",
+    company_website: "https://www.linkedin.com/company/techpandasia/",
+    icon: creator,
     iconBg: "#E6DEDD",
-    date: "Mar 2021 - Dec 2021",
+    date: "Jun 2022 - Mar 2023",
     points: [
-      "Developed a groundbreaking banking product for a Singapore-based firm, improved transaction management.",
-      "Developed a dynamic dashboard for efficient transaction management, resulting in a 30% increase in productivity.",
-      "Optimized frontend performance by achieving 20% reduction in page loading time and make it responsive.",
-      "Created a transaction report generator, reducing report generation time by 50% and enhancing data analysis.",
+      "Developed reusable React components and API integrations.",
+      "Built responsive UI and ensured cross-browser compatibility.",
+      "Worked with backend teams following Agile methodology.",
+      "Supported reliable delivery through code reviews and iterative improvements.",
     ],
   },
   {
-    title: "Software Engineer Intern",
-    company_name: "Skillrisers",
-    company_website: "https://www.skillrisers.com/",
-    icon: skillrisers,
+    title: "Software Engineer",
+    company_name: "Cylsys Software Solution Pvt Ltd.",
+    company_website:
+      "https://www.linkedin.com/company/cylsys-software-solution-pvt-ltd/",
+    icon: backend,
     iconBg: "#E6DEDD",
-    date: "Jan 2020 - Jul 2020",
+    date: "Aug 2021 - May 2022",
     points: [
-      "Contributed to the development of a Test Engine Application, empowering users to create and conduct tests seamlessly.",
-      "Built three essential modules: Teacher, Student, and Admin, ensuring comprehensive functionality for all user roles.",
-      "Collaborated effectively with the development team, actively participating in code reviews and resolving technical challenges.",
-      "Demonstrated strong problem-solving skills, consistently delivering high-quality code and meeting project deadlines.",
-    ],
-  },
-  {
-    title: "Frontend Developer",
-    company_name: "Self-employed",
-    company_website: "https://proximus.surge.sh/index.html",
-    icon: proximus,
-    iconBg: "#E6DEDD",
-    date: "Jan 2018 - Jan 2021",
-    points: [
-      "Spearheaded the development of a fully responsive website for the college coding society.",
-      "Led coding sessions, actively sharing knowledge and insights to enrich members' programming skills and understanding.",
-      "Organized informative sessions on cutting-edge technologies, including JavaScript and ReactJs.",
-      "Curated and designed challenging coding problems for college competitions.",
+      "Worked on application modules across frontend and backend layers.",
+      "Implemented feature enhancements and bug fixes for production systems.",
+      "Collaborated with teams to deliver stable releases under tight timelines.",
+      "Strengthened development practices through testing and code quality reviews.",
     ],
   },
 ];
 
 const projects = [
   {
-    name: "Aptihealth Web",
+    name: "GRMS",
     description:
-      "Revolutionizing mental healthcare in New York State with a user-friendly platform for personalized therapy and progress tracking. Provides the digital gateway to comprehensive behavioral healthcare.",
+      "Airport project focused on ground resource management with operational visibility, role-based workflows, and efficient task coordination.",
+    tags: [
+      {
+        name: "reactjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: aptihealthWeb,
+    hosted_link: "https://www.linkedin.com/in/prince-patel-48554b204/",
+  },
+  {
+    name: "AODB",
+    description:
+      "Airport Operational Database solution to centralize and distribute critical airport events and operational data across systems.",
+    tags: [
+      {
+        name: "angular",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "java",
+        color: "green-text-gradient",
+      },
+      {
+        name: "mysql",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: aptihealthApp,
+    hosted_link: "https://www.linkedin.com/in/prince-patel-48554b204/",
+  },
+  {
+    name: "Nukkadshops POS",
+    description:
+      "Point-of-sale system for retail operations covering billing, inventory flow, and transaction management with a fast UI.",
+    tags: [
+      {
+        name: "reactjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "typescript",
+        color: "green-text-gradient",
+      },
+      {
+        name: "nodejs",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: zealWeb,
+    hosted_link: "https://www.linkedin.com/in/prince-patel-48554b204/",
+  },
+  {
+    name: "Lost and Found Property",
+    description:
+      "Airport passenger support platform to track lost-and-found items, claimant details, status updates, and closure workflows.",
+    tags: [
+      {
+        name: "reactjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "mongodb",
+        color: "green-text-gradient",
+      },
+      {
+        name: "aws",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: zealApp,
+    hosted_link: "https://www.linkedin.com/in/prince-patel-48554b204/",
+  },
+  {
+    name: "FRMS",
+    description:
+      "Flight Resource Management System module for airport operations with API-driven workflows, role-based access, and real-time operational coordination.",
+    tags: [
+      {
+        name: "reactjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "expressjs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "mysql",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: rollWeb,
+    hosted_link: "https://www.linkedin.com/in/prince-patel-48554b204/",
+  },
+  {
+    name: "WAISL Admin Portal",
+    description:
+      "Internal admin platform for airport and digital operations management, including user controls, permissions, and monitoring dashboards.",
     tags: [
       {
         name: "reactjs",
@@ -239,148 +340,38 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: aptihealthWeb,
-    hosted_link: "https://www.aptihealth.com/",
-  },
-  {
-    name: "Aptihealth App",
-    description:
-      "Access top-notch mental healthcare anytime, anywhere in New York State with our innovative app. Track your progress, schedule appointments, and connect with expert therapists for personalized care.",
-    tags: [
-      {
-        name: "react-native",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "sendbird",
-        color: "green-text-gradient",
-      },
-      {
-        name: "twilio",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: aptihealthApp,
-    hosted_link: "https://apps.apple.com/us/app/aptihealth/id1477170874",
-  },
-  {
-    name: "Zeal Web",
-    description:
-      "The Zeal website elevates the experience of enjoying activities with trusted friends, fostering connections and making every interaction exciting.",
-    tags: [
-      {
-        name: "reactjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "typescript",
-        color: "green-text-gradient",
-      },
-      {
-        name: "firebase",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: zealWeb,
-    hosted_link: "https://getzeal.co/",
-  },
-  {
-    name: "Zeal App",
-    description:
-      "Discover a world of activities with friends through Zeal, an engaging platform. Create events, post updates, chat, and enjoy in-person activities hassle-free. Boost your social life with Zeal!",
-    tags: [
-      {
-        name: "react-native",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "sendgrid",
-        color: "green-text-gradient",
-      },
-      {
-        name: "typescript",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: zealApp,
-    hosted_link:
-      "https://apps.apple.com/us/app/zeal-activities-with-friends/id6446917140",
-  },
-  {
-    name: "Roll Web",
-    description:
-      "The Roll website is the gateway to the future of decentralized communities and digital assets. It allows users to seamlessly earn, redeem, send, and trade social tokens.",
-    tags: [
-      {
-        name: "reactjs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "green-text-gradient",
-      },
-      {
-        name: "formik",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: rollWeb,
-    hosted_link: "https://app.tryroll.com/",
-  },
-  {
-    name: "Roll App",
-    description:
-      "Join the future of decentralized communities and digital assets with Roll. Earn, redeem, send, and trade social tokens on this innovative platform. Experience transparent transactions and captivating UI design.",
-    tags: [
-      {
-        name: "react-native-web",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "green-text-gradient",
-      },
-      {
-        name: "storybook",
-        color: "pink-text-gradient",
-      },
-    ],
     image: rollApp,
-    hosted_link:
-      "https://play.google.com/store/apps/details?id=com.roll&hl=en_GB",
+    hosted_link: "https://www.linkedin.com/in/prince-patel-48554b204/",
   },
 ];
 
 const personalInfo = {
-  name: "Shridhar",
-  fullName: "Shridhar Rai",
-  email: "raishridhar619@gmail.com",
-  mobile: "9319751819",
-  role: "Senior Software Developer",
-  about: `I'm a skilled software developer with experience in TypeScript and
-  JavaScript, and expertise in frameworks like React.Js, Next.Js, React-naitve,
-  Node.js etc. I'm a quick learner and collaborate closely with clients to
-  create efficient, scalable, and user-friendly solutions that solve
-  real-world problems. Let's work together to bring your ideas to life!`,
-  projectsIntro: `Following projects showcases my skills and experience through
-  real-world examples of my work. Each project is briefly described with
-  live demos. It reflects my ability to solve complex problems, work
-  with different technologies, and manage projects effectively.`,
+  name: "Prince",
+  fullName: "Prince Patel",
+  email: "patelprince314@gmail.com",
+  mobile: "+91-9589892555",
+  role: "Lead Software Engineer | AI Engineer",
+  about: `Passionate full-stack developer with 4+ years of experience building
+  scalable, secure, and high-performance web applications. I work across
+  React.js, Angular, Node.js, NestJS, Express.js, MongoDB, MySQL, JWT, RBAC,
+  REST APIs, microservices, and AI-enabled solutions with MEAN and MERN stack
+  expertise. I have worked extensively on airport management projects like
+  AODB, GRMS, and FRMS, with focus on reliability and operational
+  continuity. I enjoy solving real-world
+  problems through clean architecture, strong collaboration, and continuous
+  learning.`,
+  projectsIntro: `The following projects showcase my skills through real-world
+  examples of my work. Each project is briefly described with a clear focus
+  on problem-solving, technology choices, and execution quality.`,
 };
 
 const publicUrls = {
-  resume:
-    "https://drive.google.com/file/d/1cbDow8j2FWFH71fGGYyypBN5ObvFSK0G/view?usp=sharing",
+  resume: "/prince_patel_resume.pdf",
   socialProfiles: {
     linkedin: {
       title: "linkedin",
-      link: "https://www.linkedin.com/in/shridharrai/",
+      link: "https://www.linkedin.com/in/prince-patel-48554b204/",
       icon: linkedIn,
-    },
-    github: {
-      title: "github",
-      link: "https://github.com/shridharrai",
-      icon: github,
     },
   },
 };

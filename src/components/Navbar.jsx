@@ -28,10 +28,7 @@ const Navbar = () => {
         >
           <img src={logo} alt="logo" className="w-9 h-9 object-contain" />
           <p className="text-white text-[18px] font-bold cursor-pointer flex">
-            {personalInfo.name} &nbsp;
-            <span className="lg:block hidden">| {personalInfo.role}</span>{" "}
-            &nbsp;
-            <span className="lg:block hidden">| {personalInfo.mobile}</span>
+            {personalInfo.fullName}
           </p>
         </Link>
 
@@ -53,7 +50,7 @@ const Navbar = () => {
           >
             <a
               href={publicUrls.resume}
-              download="Shridhar_Rai_Resume.pdf"
+              download="Prince_Patel_Resume.pdf"
               target="_blank"
             >
               Resume
@@ -95,7 +92,7 @@ const Navbar = () => {
               >
                 <a
                   href={publicUrls.resume}
-                  download="Shridhar_Rai_Resume.pdf"
+                  download="Prince_Patel_Resume.pdf"
                   target="_blank"
                 >
                   Resume

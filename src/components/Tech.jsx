@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { technologies } from "../constants";
-import { BallCanvas } from "./canvas";
 
 const Tech = () => {
   const [toottipTexts, setTooltipTexts] = useState({});
@@ -22,8 +21,12 @@ const Tech = () => {
           onMouseEnter={() => handleMouseEnter(index, technology.name)}
           onMouseLeave={handleMouseLeave}
         >
-          <div>
-            <BallCanvas icon={technology.icon} />
+          <div className="w-full h-full rounded-full bg-tertiary border border-white/10 shadow-md flex items-center justify-center p-5">
+            <img
+              src={technology.icon}
+              alt={technology.name}
+              className="w-14 h-14 object-contain"
+            />
           </div>
 
           {toottipTexts[index] && (
